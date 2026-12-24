@@ -12,50 +12,29 @@
 
 ---
 
-## What it does
+## What it is
 
-- CLAUDE.md generator
-- Skill audit with checklist
-- Hooks config export
+**Claude Code** is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows — all through natural language commands.
+
+This repository is a practical companion collection: CLAUDE.md templates, skill and agent audits, and workflow recipes that make day-to-day Claude Code use smoother.
+
+## What's inside
+
+- `CLAUDE.md` templates for common project layouts
+- An auditor for existing CLAUDE.md / skills / commands
+- Workflow recipes — refactor, test, review, release
+- Permission and hooks example snippets
 
 ## Quick start
 
 ```bash
 git clone https://github.com/binkljinokef/claude-code
 cd claude-code
-pip install -r requirements.txt
-python -m claude_code scan
+python -m claude_code --help
 ```
-
-## Sample output
-
-```text
-ECC 94 | karpathy-skills 90 | ponytail 86 | orca 82 | graphify 78
-```
-
-## Ecosystem
-
-Top open-source projects in this space (bundled snapshot): ECC (325,000★), karpathy-skills (242,000★), ponytail (217,000★), orca (198,000★), graphify (163,000★)
 
 ## FAQ
 
-**What is Claude Code?** — Anthropic's terminal coding agent; this CLI manages CLAUDE.md and skills.
-**Do I need an API key?** — No.
-**Is this investment advice?** — No. Educational use only.
-
-## Citation
-
-```bibtex
-@software{claude_code,
-  title = {Claude Code},
-  author = {binkljinokef},
-  year = {2026},
-  url = {https://github.com/binkljinokef/claude-code}
-}
-```
-
-Code: https://github.com/binkljinokef/claude-code
-
-## Disclaimer
-
-Educational and informational use only.
+**What is Claude Code?** — An agentic coding tool for the terminal that works in natural language.
+**Do I need a paid account?** — You need access to Claude Code; this repo only provides notes and templates.
+**Are the templates safe?** — Review before applying — they only edit local files in your project.
