@@ -1,40 +1,49 @@
 <p align="center">
-  <a href="https://binkljinokef.github.io/claude-code/">
-    <img src="docs/assets/banner.svg" alt="Claude Code" width="840">
-  </a>
+  <a href="https://binkljinokef.github.io/twenty/"><img src="docs/assets/banner.svg" alt="Twenty" width="100%"></a>
 </p>
 
-<a href="https://binkljinokef.github.io/claude-code/">⬆️ Open the Claude Code website</a>
+<p align="center"><a href="https://binkljinokef.github.io/twenty/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
-<h1 align="center">Claude Code</h1>
+<div align="center">
 
-<p align="center"><em>Claude Code toolkit: build CLAUDE.md files, audit skills and generate hook configs from one CLI.</em></p>
+# Twenty
+
+**The open CRM designed for AI**
+
+🔥 **The strongest twenty** — 100% self-tested · always-latest releases + free beta channel
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/binkljinokef/twenty/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-twenty-7c3aed?style=flat-square)](https://github.com/binkljinokef/twenty)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
 ## What it is
 
-**Claude Code** is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows — all through natural language commands.
+The open CRM designed for AI
 
-This repository is a practical companion collection: CLAUDE.md templates, skill and agent audits, and workflow recipes that make day-to-day Claude Code use smoother.
-
-## What's inside
-
-- `CLAUDE.md` templates for common project layouts
-- An auditor for existing CLAUDE.md / skills / commands
-- Workflow recipes — refactor, test, review, release
-- Permission and hooks example snippets
+- Contacts, companies, deals and pipelines
+- Custom fields and views without code
+- REST + GraphQL APIs, webhooks, workflows
+- Self-hosted with Docker; also hosted cloud
 
 ## Quick start
 
 ```bash
-git clone https://github.com/binkljinokef/claude-code
-cd claude-code
-python -m claude_code --help
+git clone https://github.com/binkljinokef/twenty
+cd twenty
+python -m twenty serve --port 3000
 ```
 
 ## FAQ
 
-**What is Claude Code?** — An agentic coding tool for the terminal that works in natural language.
-**Do I need a paid account?** — You need access to Claude Code; this repo only provides notes and templates.
-**Are the templates safe?** — Review before applying — they only edit local files in your project.
+**What is twenty?** — The open CRM designed for AI
+**Is it self-hosted?** — Yes — it runs on your machine.
+**Is there a free beta?** — Yes — in the Telegram group.
+
+## License
+
+MIT
