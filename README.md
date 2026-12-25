@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://binkljinokef.github.io/twenty/"><img src="docs/assets/banner.svg" alt="Twenty" width="100%"></a>
+  <a href="https://binkljinokef.github.io/twenty/"><img src="https://github.com/binkljinokef/twenty/raw/main/docs/assets/banner.svg" alt="Twenty" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://binkljinokef.github.io/twenty/"><b>⬆ Essential Tutorial Docs</b></a></p>
